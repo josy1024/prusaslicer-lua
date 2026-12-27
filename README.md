@@ -2,13 +2,13 @@
 
 Lua-Modi ("Print goals") für PrusaSlicer 3.0, je Werkstück-Typ ein paar Settings auf Knopfdruck. Gleiche Technik wie der mitgelieferte Vasenmodus.
 
-Die Startwerte sind für den Prusa CORE One mit 0,5er Düse und PETG gedacht. Geprüft sind sie gegen den Quellcode der 3.0.0-beta1, im Druck getestet noch nicht.
+Die Startwerte sind für den Prusa CORE One mit 0,5er Düse und PETG gedacht. Geprüft sind sie gegen den Quellcode der 3.0.0-beta1, mit den Modi selbst wurde noch nicht gedruckt. Die Filigran-Werte stammen aus einem gelungenen Druck, der über ein normales Druckprofil lief.
 
 ## Modi
 
 | Datei | Wofür | Was es ändert |
 |---|---|---|
-| `filigran.lua` | dünne, feine Teile | Mindestschichtzeit 8 s, Mindesttempo 15, Außenwand max. 70, Innenwand max. 100 mm/s, weniger Fäden |
+| `filigran.lua` | dünne, feine Teile | Mindestschichtzeit 15 s, Mindesttempo 5, Außenwand max. 70, Innenwand max. 100 mm/s, Gyroid, weniger Fäden |
 | `stabil.lua` | Haken, Halter | 6 Perimeter, 35 % Gyroid, Infill nur jede 2. Schicht (dafür dicker) |
 | `gelenke.lua` | Print-in-place | kein Brim, keine Stützen, Spülwand mit 20 mm Abstand (eine Schicht hoch), Außenwand max. 70 mm/s |
 | `haftung.lua` | hoch, wackelig | Brim 8 mm, erste Schicht 20 mm/s inkl. Bodenfläche |
@@ -27,6 +27,7 @@ Danach den Slicer neu starten. Die Modi stehen rechts unter "Print goals".
 ## Grenzen (Stand 3.0.0-beta1)
 
 * Schichthöhe geht nicht per Print goal, die bleibt Handarbeit. Elefantenfuß-Kompensation auch nicht, die steht im CORE-One-Systemprofil aber schon auf 0,2.
+* "Nacheinander drucken" geht auch nicht. Bei filigranen Teilen von Hand ausschalten, dann haben die Schichten mehr Zeit zum Abkühlen.
 * Ein Modus gilt fürs ganze Projekt, nicht für ein einzelnes Objekt.
 * Im Dialog sind nur Ganzzahlen editierbar.
 * Sind mehrere Modi aktiv, gewinnt bei gleichen Settings die alphabetisch letzte ID. Darum heißt der Favoriten-Modus `z_favoriten`.

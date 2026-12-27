@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 (2026-12-27)
+
+* Filigran: wieder 15 s Mindestschichtzeit und 5 mm/s Mindesttempo, dazu Gyroid. Das sind die Werte aus dem gelungenen Druck. Die 8 s und 15 mm/s aus 1.0.1 waren nur eine Annahme.
+
 ## 1.1.0 (2026-12-27)
 
 An die eigenen Profile angeglichen ("Managed 0.25mm ...", "0.32mm STRUCTURAL - JOSY"):
