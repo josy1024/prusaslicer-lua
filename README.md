@@ -2,6 +2,8 @@
 
 Lua-Modi ("Print goals") für PrusaSlicer 3.0, je Werkstück-Typ ein paar Settings auf Knopfdruck. Gleiche Technik wie der mitgelieferte Vasenmodus.
 
+Die Startwerte sind für den Prusa CORE One mit 0,5er Düse und PETG gedacht. Geprüft sind sie gegen den Quellcode der 3.0.0-beta1, im Druck getestet noch nicht.
+
 ## Modi
 
 | Datei | Wofür | Was es ändert |
@@ -30,3 +32,7 @@ Danach den Slicer neu starten. Die Modi stehen rechts unter "Print goals".
 * Sind mehrere Modi aktiv, gewinnt bei gleichen Settings die alphabetisch letzte ID. Darum heißt der Favoriten-Modus `z_favoriten`.
 * Unbekannte Settings meldet der Slicer nur im Log.
 * Die Lua-API ist experimentell. Nach einem Slicer-Update kurz prüfen, ob die Modi noch laden.
+
+## Lizenz
+
+AGPL-3.0, siehe [LICENSE](LICENSE).
