@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.0 (2026-12-27)
+
+* Neu: "Filigran mit Überhang" für Gitter, Kugeln und schräge Streben. Werte wie Filigran, dazu langsamer an den Überhängen und 5 mm Brim. Die Überhang-Tempos sind noch nicht erprobt.
+* Filigran bleibt unverändert.
+
 ## 1.2.0 (2026-12-27)
 
 * Filigran: wieder 15 s Mindestschichtzeit und 5 mm/s Mindesttempo, dazu Gyroid. Das sind die Werte aus dem gelungenen Druck. Die 8 s und 15 mm/s aus 1.0.1 waren nur eine Annahme.

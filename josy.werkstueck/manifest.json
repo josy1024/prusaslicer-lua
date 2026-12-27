@@ -3,7 +3,7 @@
 	"name": "Josy Werkstueck-Modi",
 	"license": "AGPL-3.0-only",
 	"min_slicer_version": "3.0.0-beta1",
-	"version": "1.2.0",
+	"version": "1.3.0",
 	"author": "josy1024",
 	"description": "Druckeinstellungen je Werkstueck als Print goals",
 	"required_apis": {
