@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased (2027-01-01)
+## 1.4.0 (2027-01-01)
 
+* Neu: "Fuzzy skin preset - light" als Print goal: Fuzzy Skin nur Außenwände, Punktabstand 0,6 mm, Stärke 0,03 mm (Werte auf der Karte mal 100, Dialog kann nur Ganzzahlen).
 * Neu: `tools/save_3mf.ps1` und `tools/save_3mf.lua` kopieren ein gespeichertes Projekt als `YYYY-MM-DD-<name>.3mf` nach `$env:OneDrive\3dp` (Ziel per Parameter oder .env-Config, Vorlage `tools/.env.example`, echte Config in `$env:APPDATA\prusaslicer-lua\.env`). Im Slicer geht das nicht, Sandbox ohne Save-API.
 
 ## 1.3.0 (2026-12-27)

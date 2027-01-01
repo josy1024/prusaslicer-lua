@@ -13,6 +13,7 @@ Die Startwerte sind für den Prusa CORE One mit 0,5er Düse und PETG gedacht. Ge
 | `stabil.lua` | Haken, Halter | 6 Perimeter, 35 % Gyroid, Infill nur jede 2. Schicht (dafür dicker) |
 | `gelenke.lua` | Print-in-place | kein Brim, keine Stützen, Spülwand mit 20 mm Abstand (eine Schicht hoch), Außenwand max. 70 mm/s |
 | `haftung.lua` | hoch, wackelig | Brim 8 mm, erste Schicht 20 mm/s inkl. Bodenfläche |
+| `fuzzy_skin_light.lua` | matte Oberfläche, leicht | Fuzzy Skin nur Außenwände, Punktabstand 0,6 mm, Stärke 0,03 mm, Werte auf der Karte mal 100 |
 | `z_favoriten.lua` | alles auf einer Karte | -1 heißt: wie im Profil |
 
 Bei "Filigran mit Überhang" sind die Überhang-Tempos noch nicht erprobt, das sind Startwerte. Gebremst wird nur, wo die Wand über die Schicht darunter hinausragt. Der Lüfter bleibt wie im Profil.
