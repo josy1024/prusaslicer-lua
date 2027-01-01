@@ -27,8 +27,22 @@ Copy-Item .\josy.werkstueck "$env:APPDATA\PrusaSlicer3-dev\lua\" -Recurse -Force
 
 Danach den Slicer neu starten. Die Modi stehen rechts unter "Print goals".
 
+## Projekt mit Datum speichern (tools/)
+
+Das offene Projekt kann kein Lua-Plugin speichern: Sandbox ohne os/io, keine Save-API. Darum erst im Slicer "Save Project as", dann:
+
+```powershell
+.\tools\save_3mf.ps1 "C:\pfad\zum\projekt.3mf"
+```
+
+* Kopiert als `YYYY-MM-DD-<name>.3mf`, Default-Ziel `$env:OneDrive\3dp`, nie überschreiben (Kollision: `-2`, `-3`)
+* `tools/save_3mf.lua` macht dasselbe mit Lua-Interpreter (`--folder=...`)
+* Config: Vorlage `tools/.env.example` nach `$env:APPDATA\prusaslicer-lua\.env` kopieren, dort `SAVE_3MF_FOLDER` setzen. Config nie ins Repo oder in den Programmordner
+* Reihenfolge: `-Folder` / `--folder=` > `$env:SAVE_3MF_FOLDER` > `.env` > Default
+
 ## Grenzen (Stand 3.0.0-beta1)
 
+* Das offene Projekt per Lua speichern geht nicht: Sandbox ohne os/io, kein Dateizugriff außerhalb des Bundles, keine Save-API. Workaround außerhalb: `tools/save_3mf.ps1` (siehe oben), kopiert nur den gespeicherten Stand.
 * Schichthöhe geht nicht per Print goal, die bleibt Handarbeit. Elefantenfuß-Kompensation auch nicht, die steht im CORE-One-Systemprofil aber schon auf 0,2.
 * "Nacheinander drucken" geht auch nicht. Bei filigranen Teilen von Hand ausschalten, dann haben die Schichten mehr Zeit zum Abkühlen.
 * Ein Modus gilt fürs ganze Projekt, nicht für ein einzelnes Objekt.

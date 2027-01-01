@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased (2027-01-01)
+
+* Neu: `tools/save_3mf.ps1` und `tools/save_3mf.lua` kopieren ein gespeichertes Projekt als `YYYY-MM-DD-<name>.3mf` nach `$env:OneDrive\3dp` (Ziel per Parameter oder .env-Config, Vorlage `tools/.env.example`, echte Config in `$env:APPDATA\prusaslicer-lua\.env`). Im Slicer geht das nicht, Sandbox ohne Save-API.
+
 ## 1.3.0 (2026-12-27)
 
 * Neu: "Filigran mit Überhang" für Gitter, Kugeln und schräge Streben. Werte wie Filigran, dazu langsamer an den Überhängen und 5 mm Brim. Die Überhang-Tempos sind noch nicht erprobt.
